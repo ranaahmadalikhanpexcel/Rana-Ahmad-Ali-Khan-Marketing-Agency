@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rana Ahmad Ali Khan | Shopify and Meta Ads</title>
+<meta name="claude:search" content="A one-page services website for Rana Ahmad Ali Khan covering Shopify store development, Facebook and Instagram ads, lead generation and SEO. Visitors read the services and process, then prepare an enquiry message. Dark green header with lime accents.">
+<style>
+:root{--ink:#10231c;--bg:#f6f5ef;--card:#fff;--muted:#55655e;--deep:#0d2b21;--lime:#c9f26b;--line:#dcded4}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Manrope",system-ui,sans-serif}
+.w{max-width:1040px;margin:auto;padding:0 20px}
+h1,h2,h3{line-height:1.15;margin:0 0 12px}
+h2{font-size:clamp(26px,4vw,36px)}
+section{padding:64px 0}
+.btn{display:inline-block;background:var(--lime);color:var(--deep);padding:13px 22px;border-radius:40px;font-weight:700;text-decoration:none;border:0;font:700 15px inherit;font-family:inherit;cursor:pointer}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin-top:28px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}
+.card p{margin:0;color:var(--muted)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap">
+</head>
+<body>
+
+<style>
+header{background:var(--deep);color:#fff}
+nav{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;padding-top:18px;padding-bottom:18px}
+nav a{color:#fff;text-decoration:none;margin-left:18px;font-size:14px}
+nav b{font-size:18px}
+.hero{padding-top:56px;padding-bottom:80px}
+.hero h1{font-size:clamp(36px,7vw,66px);font-weight:800;max-width:800px}
+.hero h1 span{color:var(--lime)}
+.hero p{color:#c4d5cd;max-width:560px;font-size:18px}
+.ghost{margin-left:14px;color:#fff;font-weight:700}
+</style>
+<header>
+<nav class="w"><b>Rana Ahmad Ali Khan</b><div><a href="#services">Services</a><a href="#process">Process</a><a href="#contact">Contact</a></div></nav>
+<div class="w hero">
+<h1>Your online store, built and <span>marketed to sell.</span></h1>
+<p>I'm a Shopify developer and Meta ads specialist. I help you start an e-commerce business and bring the right customers to it.</p>
+<p><a class="btn" href="#contact">Start your project</a> <a class="ghost" href="#services">See services</a></p>
+</div>
+</header>
+
+<section id="services" class="w">
+<h2>What I can do for you</h2>
+<div class="grid">
+<div class="card"><h3>Shopify store development</h3><p>A clean, mobile-friendly store with your products, payments and shipping set up.</p></div>
+<div class="card"><h3>Facebook &amp; Instagram ads</h3><p>Campaigns planned around your audience, budget and goal, then tested and improved.</p></div>
+<div class="card"><h3>Targeted lead generation</h3><p>Ads and forms that bring enquiries from people interested in what you offer.</p></div>
+<div class="card"><h3>SEO</h3><p>Page titles, content and site structure that help customers find you on search.</p></div>
+<div class="card"><h3>Sales growth strategy</h3><p>A practical plan for offers, content and follow-up to help you sell more.</p></div>
+<div class="card"><h3>E-commerce setup</h3><p>Guidance from idea to launch if you are starting your first online business.</p></div>
+</div>
+</section>
+
+<style>
+#process{background:var(--deep);color:#fff}
+#process .card{background:transparent;border-color:#31584a}
+#process .card p{color:#c4d5cd}
+#process b{color:var(--lime);font-size:30px}
+</style>
+<section id="process">
+<div class="w">
+<h2>How we work</h2>
+<div class="grid">
+<div class="card"><b>1</b><h3>Talk</h3><p>You tell me about your product, customers and budget.</p></div>
+<div class="card"><b>2</b><h3>Plan</h3><p>We agree on the work, timeline and price before starting.</p></div>
+<div class="card"><b>3</b><h3>Build</h3><p>I set up your store or campaigns and you review them.</p></div>
+<div class="card"><b>4</b><h3>Launch and improve</h3><p>We go live, check the results and adjust.</p></div>
+</div>
+</div>
+</section>
+
+<style>
+form{display:grid;gap:12px;max-width:560px;margin-top:24px}
+input,select,textarea{width:100%;padding:13px;border:1px solid var(--line);border-radius:12px;font:inherit;background:#fff;color:var(--ink)}
+#out{white-space:pre-wrap;margin-top:16px;max-width:560px}
+#wa{margin-left:10px}
+footer{padding:24px 0;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+</style>
+<section id="contact" class="w">
+<h2>Let's talk about your business</h2>
+<p>Fill in the form to prepare your enquiry message.</p>
+<p id="direct" hidden></p>
+<form id="f">
+<input id="n" placeholder="Your name" aria-label="Your name" required>
+<select id="s" aria-label="Service"><option>Shopify store</option><option>Facebook &amp; Instagram ads</option><option>Lead generation</option><option>SEO</option><option>Not sure yet</option></select>
+<textarea id="m" rows="4" placeholder="Tell me about your business" aria-label="About your business" required></textarea>
+<div><button class="btn">Prepare message</button></div>
+</form>
+<div id="res" hidden>
+<div class="card" id="out"></div>
+<p><button class="btn" id="copy" type="button">Copy message</button><a class="btn" id="wa" target="_blank" rel="noopener" hidden>Send on WhatsApp</a></p>
+</div>
+</section>
+
+<footer><div class="w">© Rana Ahmad Ali Khan · Shopify &amp; Digital Marketing</div></footer>
+
+<script>
+// Add your details here
+const WHATSAPP = "923221870967";
+const EMAIL = "";
+const $ = id => document.getElementById(id);
+const direct = [WHATSAPP && "WhatsApp: +" + WHATSAPP, EMAIL && "Email: " + EMAIL].filter(Boolean).join(" · ");
+if (direct) { $("direct").textContent = direct; $("direct").hidden = false; }
+$("f").addEventListener("submit", e => {
+  e.preventDefault();
+  const text = `Assalamualaikum, my name is ${$("n").value}.\nService: ${$("s").value}\n${$("m").value}`;
+  $("out").textContent = text;
+  $("res").hidden = false;
+  $("copy").textContent = "Copy message";
+  if (WHATSAPP) { $("wa").href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(text)}`; $("wa").hidden = false; }
+});
+$("copy").addEventListener("click", () => {
+  navigator.clipboard.writeText($("out").textContent).then(() => $("copy").textContent = "Copied").catch(() => $("copy").textContent = "Select and copy the text");
+});
+</script>
+</body>
+</html>
